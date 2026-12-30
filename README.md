@@ -6,9 +6,13 @@ A fully functional e-commerce application built with Next.js 16, featuring produ
 
 ## 📹 Demo Video
 
-Watch the complete user flow demonstration:
+Watch the complete user flow demonstration with **auto-playing video**:
 
-**[View Full Demo Video on GitHub Releases](https://github.com/ponnuru/next-ecom-app/releases/latest)**
+### 🚀 **[LIVE DEMO - GitHub Pages (Auto-plays)](https://ponnuru.github.io/next-ecom-app/)**
+
+or
+
+### 📥 **[Download Video Directly](https://github.com/ponnuru/next-ecom-app/raw/main/ecom-flow-demo.webm)**
 
 The demo shows:
 - ✅ Product browsing with pagination
@@ -16,6 +20,8 @@ The demo shows:
 - ✅ Real-time mini bag counter
 - ✅ Shopping cart management
 - ✅ Complete checkout flow
+
+**Video Specifications**: 1280x720 @ 30fps, WebM format, ~30 seconds, 1.6 MB
 
 ## Getting Started
 
