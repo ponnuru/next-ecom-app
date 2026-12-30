@@ -4,14 +4,19 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "dev:all": "bash start-dev.sh",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "backend:setup": "cd ecom-fastapi-backend && python3 -m venv venv && source venv/bin/activate && pip install -r requirements.txt",
+    "backend:start": "cd ecom-fastapi-backend && source venv/bin/activate && python main.py",
+    "backend:dev": "cd ecom-fastapi-backend && source venv/bin/activate && python main.py"
   },
   "dependencies": {
     "next": "16.5.3",
     "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react-dom": "19.3.1",
+    "zustand": "^5.1.1"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",
