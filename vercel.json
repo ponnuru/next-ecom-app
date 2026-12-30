@@ -1,0 +1,66 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "services": {
+    "frontend": {
+      "root": ".",
+      "framework": "nextjs",
+      "bindings": [
+        {
+          "type": "service",
+          "service": "backend",
+          "format": "url",
+          "env": "BACKEND_API_URL"
+        }
+      ]
+    },
+    "backend": {
+      "root": "ecom-fastapi-backend",
+      "framework": "fastapi",
+      "runtime": "python@3.9"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/api/products",
+      "destination": {
+        "service": "backend",
+        "path": "/products"
+      }
+    },
+    {
+      "source": "/api/products/search",
+      "destination": {
+        "service": "backend",
+        "path": "/products/search"
+      }
+    },
+    {
+      "source": "/api/products/category/:category",
+      "destination": {
+        "service": "backend",
+        "path": "/products/category/:category"
+      }
+    },
+    {
+      "source": "/api/products/:id",
+      "destination": {
+        "service": "backend",
+        "path": "/products/:id"
+      }
+    },
+    {
+      "source": "/api/:path*",
+      "destination": {
+        "service": "backend",
+        "path": "/:path*"
+      }
+    },
+    {
+      "source": "/(.*)",
+      "destination": {
+        "service": "frontend"
+      }
+    }
+  ]
+}
+

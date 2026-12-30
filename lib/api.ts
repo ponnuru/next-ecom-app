@@ -19,8 +19,14 @@ export interface ProductsResponse {
   limit: number;
 }
 
-// FastAPI backend URL - Change this if deploying to different server
-const BASE_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:8000';
+// API URL configuration
+// In production (Vercel): uses internal service routing via /api paths
+// In development: uses localhost backend
+const BASE_URL = process.env.NEXT_PUBLIC_API_URL || 
+  (typeof window === 'undefined' 
+    ? process.env.BACKEND_API_URL || 'http://localhost:8000'  // SSR/Server-side
+    : '/api'  // Client-side in production
+  );
 
 export async function getProducts(limit = 12, skip = 0): Promise<ProductsResponse> {
   try {
