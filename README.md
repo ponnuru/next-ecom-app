@@ -1,5 +1,22 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+# 🛍️ Next.js E-Commerce Application
+
+A fully functional e-commerce application built with Next.js 16, featuring product browsing, shopping cart management, and checkout flow.
+
+## 📹 Demo Video
+
+Watch the complete user flow demonstration:
+
+**[View Full Demo Video on GitHub Releases](https://github.com/ponnuru/next-ecom-app/releases/latest)**
+
+The demo shows:
+- ✅ Product browsing with pagination
+- ✅ Add to cart functionality
+- ✅ Real-time mini bag counter
+- ✅ Shopping cart management
+- ✅ Complete checkout flow
+
 ## Getting Started
 
 First, run the development server:
